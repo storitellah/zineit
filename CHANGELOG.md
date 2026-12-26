@@ -1,5 +1,37 @@
 # Changelog — MakeZines by Storitellah
 
+## v7.0.0 — 2026-12-27
+Several zines at once, a design library, new exports and a simpler interface.
+
+### Added
+- **Your zines.** A home screen with every zine you have made. Work on several at once in tabs, each with its own undo history. Duplicate, rename, delete, and copy and paste between them.
+- **Saving.** Zines save as you work to a library in the browser. Save one to a `.makezines` file, or all of them to a zip. Opening a file adds a zine and never replaces the one on screen.
+- **Design library.** 28 whole zines, 30 front covers, 81 page designs, 16 back covers and 29 themes, previewed with your own photos. Any page can be saved as a template.
+- **32 quick layouts**, up from 18.
+- **Exports.** Stapled booklets as PDF, single pages with bleed and crop marks, facing pages, and a flipbook in one web page file.
+- **A check before printing** that finds empty frames, unwritten text, small photos and text that does not fit.
+- Shapes, QR codes, page colours, 18 photo looks with light, contrast and colour, round and rounded frames, borders, opacity, alignment and exact positions in inches or millimetres.
+- Text styles, line height, letter spacing, italics and capitals.
+- Place all photos on pages in one step.
+- Six more formats: A6, 5.5 in square, A5 landscape, US Letter, comic book and 7 × 10 in magazine.
+- A list of keyboard shortcuts (press ?).
+
+### Changed
+- Double-click text to write on the page. Double-tap on touch screens.
+- The right panel, header and export options are rebuilt with one icon set and fewer controls.
+- Choosing another size refits the pages.
+- The reminder to save a file is weekly, and never appears on a new zine.
+- Full-bleed photos no longer trigger the margin warning.
+
+### Fixed
+- Double-clicking a photo or text on the page did nothing in current browsers.
+- Clicking an element without moving it added an undo step.
+- Printed booklets had sheet labels over the artwork.
+
+### Removed
+- Focus mode, the clock, the reset button, the date stamp, double-arrow page buttons, the separate cover, template and JPG windows, the graphic import button and the QR code in the reader. Their useful parts are in the gallery, the Export panel and the File menu.
+- The unused sync server, old planning documents and the out-of-date Android copy of the app.
+
 ## v6.3.0 — 2026-10-20
 A redesign around Adobe's Spectrum principles, a timeline that shows the whole book, photos dropped
 straight onto pages, 18 page layouts, and layouts tuned for phones, iPads and Android tablets.

@@ -9,3 +9,4 @@ android/local.properties
 *.keystore
 *.jks
 keystore.properties
+android/app/src/main/assets/public/

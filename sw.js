@@ -1,7 +1,5 @@
-/* ZineIt service worker — offline-first for the hosted build.
-   ZineIt is a single file, so there is very little to cache and nothing to phone home
-   about. Your photographs live in IndexedDB and are never touched by this worker. */
-const CACHE = 'zineit-v4.2';
+/* MakeZines service worker: keeps the app working offline. Your photographs live in IndexedDB and are never touched by this worker. */
+const CACHE = 'makezines-7.0.0';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './favicon.ico', './favicon.svg', './apple-touch-icon.png', './icon-192.png', './icon-512.png', './install.js'];
 // Fonts and the HEIC decoder come from these hosts; they are stored the first time they load.

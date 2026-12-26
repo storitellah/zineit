@@ -1,10 +1,22 @@
-# Making a 16-page mini zine
+# Printing, folding and binding
+
+## One sheet, eight pages
+
+1. Choose **Mini zine, 8-page A4** and lay out your pages.
+2. In **Export**, choose **One folded sheet** and save the PDF or print it. Use one side of the paper, landscape, at 100% size with no margins.
+3. Fold the sheet in half three times to make creases, then open it out.
+4. Cut along the middle crease between the two centre panels.
+5. Fold the sheet lengthways, push the ends together so the cut opens, and fold the pages round the front cover.
+
+**How to fold** in the Export panel shows each step.
+
+## Booklets, starting with sixteen pages
 
 Four sheets of A4. Printed both sides, folded together, stapled through the spine.
 This is the same construction a print shop calls *saddle stitch* — the difference is
 you can do it at a kitchen table for the price of the paper.
 
-## Before you lay anything out
+### Before you lay anything out
 
 A 16-page saddle-stitched zine has **16 pages, covers included**:
 
@@ -18,7 +30,7 @@ A 16-page saddle-stitched zine has **16 pages, covers included**:
 
 Page counts must be a multiple of four — that is arithmetic, not a preference. Each
 folded sheet contributes four pages, so there is no such thing as an 18-page saddle
-zine. ZineIt fixes the count at 16 for this format so you cannot back yourself into
+zine. MakeZines fixes the count at 16 for this format so you cannot back yourself into
 a corner halfway through.
 
 ## Reading order is not print order
@@ -27,8 +39,7 @@ The single hardest thing about a folded zine is that the printer never sees your
 pages in order. Fold a sheet in half and page 1 ends up back-to-back with page 2 but
 side-by-side with page 16.
 
-ZineIt works this out for you. Open **Print 16-page sheets (saddle stitch)** and you
-get both views:
+MakeZines works this out for you. In **Export**, choose **Booklet**. For sixteen pages the sheets are:
 
 ```
 Sheet 1  front   16 |  1        ← the covers

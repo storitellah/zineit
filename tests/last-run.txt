@@ -1,4 +1,4 @@
-MakeZines v6.3.0 test run — 2026-10-20T19:50:09.383Z
+MakeZines v7.0.0 test run — 2026-12-26T21:50:42.016Z
 PASS  boots into a valid A4 mini-zine project — borderless by default
 PASS  the classic US Letter mini zine is still available (the dimension tests below use it)
 PASS  spread model: cover alone · 3 interior pairs · back alone
@@ -12,7 +12,7 @@ PASS  zoom: 100% / in / out / fit stays capped (reduced preview)
 PASS  preview page numbers: interiors only, toggleable
 PASS  template g4 places four frames inside margins
 PASS  photo placed with aspect lock adopts its true proportions
-PASS  Fit / Fill / Centre buttons act instantly
+PASS  Fit and Fill act instantly; centring keeps the zoom
 PASS  reset crop restores fill, centre and zero rotation; reset frame restores the template frame
 PASS  stage a clean page: one photo, room to move, no empty placeholders
 PASS  plain drag moves the frame (grid-snapped)
@@ -120,16 +120,16 @@ PASS  more photos than the new template has frames: none are thrown away
 PASS  text carries across by role, not by luck
 PASS  applying to the whole zine assigns covers, intro and closing automatically
 PASS  a template applied to 16 pages leaves a valid, saveable project
-PASS  custom templates: save from a page, duplicate, export, import
+PASS  saved templates: save from a page, export, import
 PASS  a junk file cannot poison the template library
 PASS  custom templates persist across sessions
 PASS  text colour is part of the model, rendered and exported
-PASS  the template browser opens, previews and applies
+PASS  the template gallery opens on every tab, previews and applies
 PASS  the right panel is tabbed — one pane at a time, no endless scroll
 PASS  every control the brief asks for is in the window, not buried
 PASS  the project title is compact but never truncated in the file
 PASS  panels resize, collapse and remember where you left them
-PASS  focus mode and preview-only hide the furniture, Esc brings it back
+PASS  the backslash key tucks the panels away; preview hides everything, Esc brings it back
 PASS  the bleed hint tells the truth about millimetres
 PASS  the layers panel lists the page stack, front to back
 PASS  layer reordering changes what sits on top
@@ -156,7 +156,7 @@ PASS  a corrupt photo transform is caught by the verifier
 PASS  16-page saddle-stitch zine: fixed page count, covers named
 PASS  saddle imposition: the page order that comes out of the printer
 PASS  reading order stays 1…16 regardless of print order
-PASS  saddle print builds four duplex sheets, two pages each, with fold lines
+PASS  saddle print builds four duplex sheets, two pages each
 PASS  A4 zines open full-bleed by default; margins remain available
 PASS  3:2 photobook formats exist in both orientations
 PASS  file naming: exports and backups follow the house scheme, sanitised
@@ -172,11 +172,11 @@ PASS  rulers markup and engine are present
 PASS  toolbar buttons carry text labels, not bare icons
 PASS  Export stands alone with its own button
 PASS  pan mode toggles from both the toolbar and the properties panel
-PASS  clock and autosave live in a footer pinned to the bottom of the panel, on every tab
+PASS  the save status is always in view, in the header
 PASS  audio notes are gone from every surface
 PASS  support and feedback route to hello@storitellah.com
 PASS  print/PDF export carries the chosen text colour (regression: was hardcoded #1b1b1b)
-PASS  no export path hardcodes a text colour; each falls back to INK
+PASS  screen, print and image exports share one text style
 PASS  hidden text layers are omitted from print/PDF, matching screen and JPG export
 PASS  print text gets the same inner padding as screen and canvas
 PASS  front-cover templates apply to the first page and set a real title
@@ -203,7 +203,7 @@ PASS  old saves with the fit boolean still resolve to a sane mode
 PASS  the illustrated fold guide is in the app, with all six steps drawn
 PASS  the A4 mini zine panel grid tiles A4 exactly — truly nothing to trim
 PASS  each format prints on its native paper: A4 zine → A4, Letter zine → Letter
-PASS  double-clicking a text box opens exactly that text in the Text editor, focused
+PASS  double-clicking a text box writes on the page itself
 PASS  openTextInEditor is exposed and safe on a missing id
 PASS  convertProjectFormat re-fits every frame, text and guide from A5 to A4 portrait
 PASS  conversion cannot stretch a photo — only the width transform is stored
@@ -232,7 +232,6 @@ PASS  the imposed A4 sheet targets a true 300 DPI on A4 paper
 PASS  the flipbook steps through pages and clamps at the ends
 PASS  double-page view pairs facing pages, cover and back alone (like a real book)
 PASS  the reader scrolls only when zoomed past fit
-PASS  the phone QR is a real, inlined code that deep-links to the flipbook
 PASS  a ?read deep-link opens the flipbook on load
 PASS  the reader scrolls when zoomed: book is not clamped and the stage uses safe centring
 PASS  the flipbook reads the current project only (no PDF/file open path)
@@ -253,6 +252,22 @@ PASS  device detection: phones, iPads (even posing as a Mac), Android tablets an
 PASS  Text and Read tabs hide the page/zoom controls that only drive the layout canvas
 PASS  CSS and JS agree on when the compact (drawer) layout applies
 PASS  Spectrum layer: neutral surfaces, one accent, underline tabs, no duplicate controls
+PASS  several zines stay open at once, each with its own pages and undo
+PASS  zines live in the library: list, duplicate, rename, delete
+PASS  photos used by any zine are never swept up
+PASS  a closed zine opens again as it was
+PASS  copy in one zine, paste in another
+PASS  every theme, cover, page and back design is sound on every format
+PASS  every whole-zine template builds a complete, valid zine
+PASS  changing the theme restyles the zine and keeps the words
+PASS  booklets: any page count is padded to whole sheets, blanks before the back cover
+PASS  multi-page PDFs: right page count, trim and bleed boxes, sound cross-reference table
+PASS  the flipbook is one self-contained page and escapes the title
+PASS  QR codes are square, sized right and refuse text that is too long
+PASS  the print check finds empty frames, unwritten text and soft photos
+PASS  photo looks are the same matrix on screen and in exports
+PASS  place all: photos fill empty frames first, then new pages
+PASS  a photo that bleeds off the page is not flagged; a near miss is
 PASS  no page errors or uncaught exceptions across the whole run
 
-255 passed · 0 failed
+270 passed · 0 failed
